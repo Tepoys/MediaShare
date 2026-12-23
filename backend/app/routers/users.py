@@ -8,4 +8,4 @@ userRouter = APIRouter(
 
 @userRouter.get("/")
 async def get_users():
-    return {404: {"description": "Not found"}}
+    return {400: {"description": "Not found"}}
