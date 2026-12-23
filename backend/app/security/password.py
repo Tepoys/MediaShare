@@ -3,7 +3,9 @@ import hmac
 from argon2 import PasswordHasher
 from argon2.exceptions import InvalidHashError, VerificationError, VerifyMismatchError
 
-# TODO import pepper
+from app.core.config import settings
+
+pepper = settings.PEPPER.get_secret_value()
 
 
 # apply pepper through hmac sha256
